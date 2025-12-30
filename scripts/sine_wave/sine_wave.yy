@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"sine_wave",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"sine_wave",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

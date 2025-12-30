@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"placeground",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"placeground",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
